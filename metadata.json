@@ -1,0 +1,6 @@
+{
+  "name": "Technical Sunil",
+  "description": "All Creator Tools in One Place — Bilingual Hindi & English toolkit for social and video creators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
